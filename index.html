@@ -44,6 +44,7 @@
     <a href="#apps" data-i18n="nav.apps">Aplicaciones</a>
     <a href="#platform" data-i18n="nav.platform">Plataforma</a>
     <a href="#principles" data-i18n="nav.principles">Cómo trabajo</a>
+    <a href="#contact" data-i18n="nav.contact">Contacto</a>
   </nav>
   <div class="controls">
     <button class="pill" id="lang" type="button" aria-label="Cambiar idioma / Change language"><span data-l="es">ES</span><span data-l="en">EN</span></button>
@@ -71,6 +72,7 @@
       <a class="btn" href="https://www.linkedin.com/in/rodrigorinconsanchez/" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" class="fill"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2zM8 19H5v-9h3zM6.5 8.3a1.8 1.8 0 1 1 0-3.5 1.8 1.8 0 0 1 0 3.5zM19 19h-3v-4.7c0-1.1 0-2.6-1.6-2.6s-1.8 1.2-1.8 2.5V19h-3v-9h2.9v1.2a3.2 3.2 0 0 1 2.8-1.5c3 0 3.6 2 3.6 4.6z"/></svg>
         LinkedIn</a>
+      <a class="btn" href="#contact" data-mail><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> <span data-i18n="contact.email">Correo</span></a>
       <a class="btn ghost" href="https://gito333.github.io/" target="_blank" rel="noopener"><span data-i18n="hero.blog">CV y blog</span> ↗</a>
     </div>
     <dl class="stats reveal">
@@ -108,11 +110,13 @@
     <div class="principles" id="principles-grid"></div>
   </section>
 
-  <section class="contact reveal">
+  <section class="contact reveal" id="contact">
     <h2 data-i18n="contact.title">¿Hablamos?</h2>
-    <p data-i18n="contact.sub">Busco retos donde la IA tenga que funcionar de verdad en producción. Escríbeme por LinkedIn o echa un vistazo a mi GitHub.</p>
+    <p data-i18n="contact.sub">Busco retos donde la IA tenga que funcionar de verdad en producción. Escríbeme por correo o LinkedIn, o echa un vistazo a mi GitHub.</p>
     <div class="cta">
-      <a class="btn primary" href="https://www.linkedin.com/in/rodrigorinconsanchez/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a class="btn primary" href="#contact" data-mail><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> <span data-i18n="contact.write">Escríbeme</span></a>
+      <button class="btn" type="button" id="copy-mail" aria-label="Copiar correo"><svg viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> <span class="mail-text">Correo</span></button>
+      <a class="btn" href="https://www.linkedin.com/in/rodrigorinconsanchez/" target="_blank" rel="noopener">LinkedIn ↗</a>
       <a class="btn" href="https://github.com/gito333" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
   </section>

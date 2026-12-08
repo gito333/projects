@@ -41,7 +41,8 @@
   // ---------- Textos de la interfaz ----------
   const UI = {
     es: {
-      "nav.apps": "Aplicaciones", "nav.platform": "Plataforma", "nav.principles": "Cómo trabajo",
+      "nav.apps": "Aplicaciones", "nav.platform": "Plataforma", "nav.principles": "Cómo trabajo", "nav.contact": "Contacto",
+      "contact.email": "Correo", "contact.write": "Escríbeme", copied: "¡Copiado!",
       "hero.eyebrow": "Construyendo ahora mismo",
       "hero.title1": "Aplicaciones reales con",
       "hero.lead": "Soy Rodrigo Rincón, científico de datos. Diseño, programo y opero de punta a punta productos con IA, visión por computador y 3D sobre una plataforma autoalojada con observabilidad completa. Aquí están todos, con su objetivo en una frase.",
@@ -53,7 +54,7 @@
       "platform.sub": "Todas las aplicaciones corren en un servidor propio que también diseño y opero: contenedores, red privada, observabilidad, copias cifradas y GPU en la nube solo cuando hace falta.",
       "principles.title": "Cómo trabajo",
       "contact.title": "¿Hablamos?",
-      "contact.sub": "Busco retos donde la IA tenga que funcionar de verdad en producción. Escríbeme por LinkedIn o echa un vistazo a mi GitHub.",
+      "contact.sub": "Busco retos donde la IA tenga que funcionar de verdad en producción. Escríbeme por correo o LinkedIn, o echa un vistazo a mi GitHub.",
       "foot.made": "Hecho a mano, sin frameworks · Desplegado en Cloudflare Pages",
       "foot.source": "Código fuente",
       "foot.note": "Los repositorios de las aplicaciones son privados porque manejan datos personales; el código se puede enseñar en una entrevista.",
@@ -61,7 +62,8 @@
       typed: ["agentes de IA", "visión por computador", "3D en tiempo real", "IA generativa", "infraestructura propia"]
     },
     en: {
-      "nav.apps": "Apps", "nav.platform": "Platform", "nav.principles": "How I work",
+      "nav.apps": "Apps", "nav.platform": "Platform", "nav.principles": "How I work", "nav.contact": "Contact",
+      "contact.email": "Email", "contact.write": "Email me", copied: "Copied!",
       "hero.eyebrow": "Building right now",
       "hero.title1": "Real-world apps built with",
       "hero.lead": "I'm Rodrigo Rincón, a data scientist. I design, build and run end-to-end products with AI, computer vision and 3D on a self-hosted platform with full observability. Here they all are, each with its goal in one sentence.",
@@ -73,7 +75,7 @@
       "platform.sub": "Every app runs on a server I also design and operate: containers, a private network, observability, encrypted backups and cloud GPUs only when they're needed.",
       "principles.title": "How I work",
       "contact.title": "Let's talk",
-      "contact.sub": "I'm looking for challenges where AI has to actually work in production. Reach me on LinkedIn or take a look at my GitHub.",
+      "contact.sub": "I'm looking for challenges where AI has to actually work in production. Reach me by email or LinkedIn, or take a look at my GitHub.",
       "foot.made": "Hand-made, no frameworks · Deployed on Cloudflare Pages",
       "foot.source": "Source code",
       "foot.note": "The app repositories are private because they handle personal data; happy to walk through the code in an interview.",
@@ -427,6 +429,23 @@
     }
     typeTimer = setTimeout(step, 2200);
   }
+
+  // ---------- Contacto ----------
+  // La dirección se monta en el navegador para que no aparezca tal cual en el HTML ni en el repo.
+  const MAIL = ["rodrigorincon324", "moc.liamg"];
+  const mail = () => MAIL[0] + "@" + MAIL[1].split("").reverse().join("");
+  $$("[data-mail]").forEach((a) => { a.href = "mailto:" + mail(); });
+  const mailText = $("#copy-mail .mail-text");
+  mailText.textContent = mail();
+  let copyTimer;
+  $("#copy-mail").addEventListener("click", () => {
+    const done = () => {
+      mailText.textContent = UI[lang].copied; clearTimeout(copyTimer);
+      copyTimer = setTimeout(() => { mailText.textContent = mail(); }, 1800);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(mail()).then(done, () => { location.href = "mailto:" + mail(); });
+    else location.href = "mailto:" + mail();
+  });
 
   // ---------- Eventos ----------
   $("#filters").addEventListener("click", (e) => {

@@ -113,7 +113,7 @@ h1 { font-family: var(--display); font-size: clamp(40px, 7vw, 84px); line-height
 .cta { display: flex; flex-wrap: wrap; gap: 12px; }
 .btn {
   display: inline-flex; align-items: center; gap: 8px; padding: 12px 20px; border-radius: 12px;
-  font-weight: 600; font-size: 15px; text-decoration: none; color: var(--text);
+  font-family: inherit; font-weight: 600; font-size: 15px; text-decoration: none; color: var(--text); cursor: pointer;
   background: var(--surface); border: 1px solid var(--border); backdrop-filter: blur(8px);
   transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 }

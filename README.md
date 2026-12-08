@@ -37,7 +37,6 @@ Una web estática, bilingüe (ES/EN) y con tema claro/oscuro que reúne las apli
 | 🎙️ **Transcriptor** | Transcripción local de audio y vídeo en cualquier idioma | whisper.cpp · aiohttp |
 | 📚 **Biblioteca** | Videoteca con streaming para todo el contenido generado | Flask · FFmpeg |
 | 🏗️ **Reformas Gómez Prada** | Web corporativa para una empresa de reformas (cliente real) | HTML/CSS/JS · Cloudflare Pages |
-| 🎮 **El Filtro** | Qué jugar en Game Pass según las reseñas de Steam | Node.js |
 | 💡 **WLED Effects** | Portal de efectos para la iluminación LED de casa | Python · WLED |
 
 Todas corren sobre una plataforma propia: **Docker + Portainer**, red privada con **Tailscale**, observabilidad con **OpenTelemetry → VictoriaMetrics/Logs/Traces + Grafana + Pyroscope**, copias cifradas con **restic** y **GPU de Google Colab** solo cuando hace falta.

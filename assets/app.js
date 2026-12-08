@@ -269,16 +269,6 @@
       stack: ["HTML", "CSS", "JavaScript", "Cloudflare Pages", "DNS"]
     },
     {
-      id: "filtro", name: "El Filtro", icon: "game", accent: "#4ade80", status: "active",
-      cats: ["web", "data"],
-      tagline: { es: "Qué jugar en Game Pass según las reseñas de Steam", en: "What to play on Game Pass, ranked by Steam reviews" },
-      desc: {
-        es: "Cruza el catálogo de PC Game Pass con las bibliotecas de Steam y Epic y permite ordenar por porcentaje de reseñas positivas, volumen de reseñas o fecha, con filtros y favoritos.",
-        en: "Cross-references the PC Game Pass catalogue with Steam and Epic libraries, sortable by positive-review percentage, review volume or release date, with filters and favourites."
-      },
-      stack: ["Node.js", "JavaScript", "OpenTelemetry"]
-    },
-    {
       id: "wled", name: "WLED Effects", icon: "led", accent: "#fde047", status: "beta",
       cats: ["web"],
       tagline: { es: "Portal de efectos para la iluminación LED de casa", en: "Effects portal for home LED lighting" },
@@ -296,8 +286,7 @@
       title: { es: "Acceso", en: "Access" },
       nodes: [
         { i: "lock", t: "Tailscale", d: { es: "Red privada con HTTPS; nada expuesto a internet", en: "Private network with HTTPS; nothing exposed to the internet" } },
-        { i: "cloud", t: "Cloudflare", d: { es: "CDN y DNS para las webs públicas", en: "CDN and DNS for public sites" } },
-        { i: "key", t: "Vaultwarden", d: { es: "Gestor de secretos autoalojado", en: "Self-hosted secrets manager" } }
+        { i: "cloud", t: "Cloudflare", d: { es: "CDN y DNS para las webs públicas", en: "CDN and DNS for public sites" } }
       ]
     },
     {
